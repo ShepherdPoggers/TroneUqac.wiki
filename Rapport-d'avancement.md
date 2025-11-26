@@ -2,6 +2,8 @@
  
 * Page d’accueil qui affiche les différentes toilettes.
 * Page pour noter la toilette.
+* Un système pour dynamiquement afficher les toilettes.
+* Un système pour mettre à jour le ranking des toilettes.
 
 # Fonctionnalité à faire 
 
