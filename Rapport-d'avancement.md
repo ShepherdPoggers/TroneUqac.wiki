@@ -6,3 +6,5 @@
 # Fonctionnalité à faire 
 
 * Un moyen pour voir les notes plus précises tel que la quantité de papier de toilette.
+* Rajouter une panoplie de toilette.
+* Mettre pour chaque toilette qui peut la visité homme, femme ou mixte.
