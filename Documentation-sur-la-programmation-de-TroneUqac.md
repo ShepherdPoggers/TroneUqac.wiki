@@ -7,7 +7,7 @@ Le serveur flask utilise la libraire python [Flask](https://flask.palletsproject
 # Tri des toilettes
 
 # Notation des toilettes
-La notation des toilettes est basé sur quatre critères qui utilisent des fonctions sliders. Les notes vont changé la moyenne en illustrant les étoiles en or durant l'évaluation et après l'envoie de celle-ci, la moyenne de la toilette et les notes vont être enregistré dans le JSON.
+La notation des toilettes est basé sur quatre critères qui utilisent des fonctions sliders, ces sliders vont de 1 à 5. 1 étant la note la plus basse et 5 étant la note la plus élevé, les notes changent la moyenne en illustrant les étoiles en or durant l'évaluation et après l'envoie de celle-ci, la moyenne de la toilette et les notes vont être enregistré dans le JSON.
 
 # Stockage des toilettes
 
