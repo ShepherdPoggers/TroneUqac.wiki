@@ -10,5 +10,7 @@ Le serveur flask utilise la libraire python [Flask](https://flask.palletsproject
 
 # Stockage des toilettes
 
+Les différentes toilettes de l'UQAC sont stockés dans un fichier JSON qui est chargé par l'application python lorsque nécessaire.
+
 ## Page de connexion
 La page de connexion utilise principalement le serveur flask pour fonctionner. Les utilisateurs sont stockés dans un JSON **(très mauvaise pratique, à changer)**. L'application python permet de faire des liens avec divers fonction pour charger un compte ou en créer un.
