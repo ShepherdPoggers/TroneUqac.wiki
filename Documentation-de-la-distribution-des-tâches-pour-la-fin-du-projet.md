@@ -8,4 +8,4 @@
 * Fixer le boutton de retour : Pris en charge par Alice Pilote
 * Faire le CSS mobile :  Pris en charge par Alice Pilote
 * Faire le css de la page de connexion : Pris en charge par Alice Pilote
-* Ajouter de la visualisation : Pris en charge par Jérémy Bouchard
+* Ajouter de la visualisation : Pris en charge par Jérémie Bouchard
