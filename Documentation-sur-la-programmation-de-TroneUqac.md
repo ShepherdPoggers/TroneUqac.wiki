@@ -4,6 +4,11 @@ pour faire le lien entre les différentes pages et s'occuper de la gestion des t
 Il permet de rediriger vers la page de connexion si l'utilisateur n'est pas connecté, 
 de mettre à jour les toilettes lors de la notation et de passer en paramètre une toilette vers la page de notation.
 
+# Page de connexion
+La page de connexion utilise principalement le serveur flask pour fonctionner. 
+Les utilisateurs sont stockés dans un JSON **(très mauvaise pratique, à changer)**. 
+L'application python permet de faire des liens avec divers fonction pour charger un compte ou en créer un.
+
 # Tri des toilettes
 Le tri des toilettes permet à l'utilisateur de retrouver plus rapidement une toilette.
 La page principale propose des filtres (ex : bâtiment/étage) et/ou un tri (ex : meilleure note, pire note).
@@ -35,10 +40,7 @@ Ce mode de stockage est volontairement simple et adapté à un projet académiqu
 Dans une version future, ces fichiers pourraient être remplacés par une base de
 données afin d'améliorer la performance et la sécurité.
 
-## Page de connexion
-La page de connexion utilise principalement le serveur flask pour fonctionner. 
-Les utilisateurs sont stockés dans un JSON **(très mauvaise pratique, à changer)**. 
-L'application python permet de faire des liens avec divers fonction pour charger un compte ou en créer un.
+
 
 ## Interface utilisateur et pages Web
 Certaines pages du projet utilisent une interface plus interactive, notamment la page de détails d’une toilette. 
